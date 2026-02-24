@@ -1,0 +1,11 @@
+{
+  "name": "mini-mahjong-web",
+  "version": "1.0.1",
+  "private": true,
+  "description": "簡易可預覽的網頁麻將遊戲",
+  "scripts": {
+    "start": "python3 -m http.server ${PORT:-4173}",
+    "dev": "python3 -m http.server ${PORT:-4173}",
+    "preview": "python3 -m http.server ${PORT:-4173}"
+  }
+}

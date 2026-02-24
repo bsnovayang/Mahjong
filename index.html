@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>迷你網頁麻將</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section id="start-screen" class="card visible">
+        <h1>🀄 迷你麻將</h1>
+        <p>1 位玩家 + 3 位 NPC，先湊出「刻子 + 對子」就獲勝。</p>
+        <button id="start-btn" class="primary">開始遊戲</button>
+      </section>
+
+      <section id="game-screen" class="card hidden">
+        <header class="top-bar">
+          <div>
+            <h2 id="round-title">第 1 局</h2>
+            <p id="deck-info">牌堆：0</p>
+          </div>
+          <button id="end-session-btn" class="danger">結束本次對戰</button>
+        </header>
+
+        <section class="npc-area" id="npc-area"></section>
+
+        <section class="player-area">
+          <h3>你的手牌（點一下打出）</h3>
+          <div id="player-hand" class="tile-row"></div>
+        </section>
+
+        <section class="controls">
+          <button id="draw-btn" class="primary">摸牌</button>
+          <p id="turn-info">輪到你</p>
+        </section>
+
+        <section class="log-area">
+          <h3>對局紀錄</h3>
+          <ul id="log-list"></ul>
+        </section>
+      </section>
+
+      <section id="result-screen" class="card hidden">
+        <h2 id="result-title">本局結束</h2>
+        <div id="result-details"></div>
+        <div class="button-row">
+          <button id="next-round-btn" class="primary">下一局</button>
+          <button id="back-to-start-btn">回到首頁</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
